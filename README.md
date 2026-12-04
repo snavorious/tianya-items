@@ -1,7 +1,7 @@
 # tianya-items
 
 The seeder half of a two-stage ArchiveTeam-style project for
-[tianya.net](https://www.tianya.net/). [`tianya-grab`](https://github.com/kanuvutiq/tianya-grab)'s
+[tianya.net](https://www.tianya.net/). [`tianya-grab`](https://github.com/snavorious/tianya-grab)'s
 `pipeline.py` is stage two: it consumes `thread:<id>`/`board:<id>` items
 a tracker hands it. This is stage one.
 
